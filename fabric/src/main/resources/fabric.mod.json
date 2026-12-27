@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${version}",
+	"name": "${mod_name}",
+	"description": "${description}",
+	"authors": ["${mod_author}"],
+	"contributors": ["pizzatime", "XenoMustache"],
+	"contact": {
+		"homepage": "https://github.com/astryxion/Iron-Furnaces",
+		"sources": "https://github.com/astryxion/Iron-Furnaces",
+		"issues": "https://github.com/astryxion/Iron-Furnaces/issues"
+	},
+	"license": "${license}",
+	"icon": "assets/ironfurnaces/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["ironfurnaces.IronFurnacesFabric"],
+		"client": ["ironfurnaces.IronFurnacesClient"],
+		"jei_mod_plugin": ["ironfurnaces.jei.IronFurnacesJEIPlugin"]
+	},
+	"mixins": ["ironfurnaces.mixins.json"],
+	"accessWidener": "ironfurnaces.accesswidener",
+	"depends": {
+		"fabricloader": ">=${fabric_loader_version}",
+		"minecraft": ">=26.4",
+		"java": ">=${java_version}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"jei": "*"
+	}
+}
